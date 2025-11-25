@@ -27,7 +27,7 @@ base_url = "https://go.drugbank.com/unearth/q?utf8=✓&searcher=drugs&query=anti
 all_drugs = []
 page = 1
 
-while page < 6:
+while page < 10:
     print(f"📄 Scraping page {page}...")
 
     url = base_url + str(page)
